@@ -1,6 +1,10 @@
 import { StyleSheet } from "react-native";
 
 const stylesContainers = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#F8FAFC',
+  },
     top: {
       width: "100%",
       height: "80%",

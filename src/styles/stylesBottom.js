@@ -74,6 +74,7 @@ const styleBottom = StyleSheet.create({
     containerTextFinal: {
         flexDirection: "row",
         marginTop: 20,
+        gap: 10,
     },
     textOneFinal: {
         color: "lightgray",

@@ -2,6 +2,7 @@ import { View,Text, TextInput, Pressable, Image } from "react-native"
 import styleBottom from "../styles/stylesBottom"
 import stylesContainers from "../styles/styleContainers"
 import { useState } from "react"
+import ButtonLoginComponent from "./ButtonLogin"
 
 import facebookImg from "../img/Facebook_f_logo_(2019).svg.png"
 import twitterImg from "../img/Logo_of_Twitter.svg.png"
@@ -20,18 +21,18 @@ export default function BottomComponent() {
       <Text style={[styleBottom.titulo]}>Welcome Back</Text>
 
       <TextInput style={[styleBottom.input]} placeholder='Enter email...' value={email} onChangeText={(value) => {setEmail(value)}}></TextInput>
+
       <TextInput style={[styleBottom.input]} 
      secureTextEntry={true} placeholder='Enter password...' value={password} onChangeText={(value) => {setPassword(value)}}></TextInput>
     
     <View style={styleBottom.supportInputs}>
-            <Text style={styleBottom.textsSupport}>Remember Me</Text>
-            <Pressable>
-                <Text style={[styleBottom.textsSupport, styleBottom.textPassword]}>Forgot Password?</Text>
-            </Pressable>
+        <Text style={styleBottom.textsSupport}>Remember Me</Text>
+        <Pressable>
+            <Text style={[styleBottom.textsSupport, styleBottom.textPassword]}>Forgot Password?</Text>
+         </Pressable>
     </View>
 
-
-     <Pressable style={styleBottom.botaoLogin} onPress={() => {
+    <Pressable style={styleBottom.botaoLogin} onPress={() => {
         console.log(email)
         console.log(password)
         if(email !== "admin"){
@@ -47,6 +48,7 @@ export default function BottomComponent() {
      }}>
         <Text style={styleBottom.textBotao}>Sing In</Text>
      </Pressable>
+
 
         <View style={styleBottom.containerLinha}>
         <View style={styleBottom.linha}></View>
